@@ -1,0 +1,21 @@
+# Ignore node_modules in both frontend & backend
+node_modules/
+frontend/node_modules/
+Backend/node_modules/
+
+# Environment files
+.env
+frontend/.env
+Backend/.env
+
+# Logs
+logs
+*.log
+
+# Build folders
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db

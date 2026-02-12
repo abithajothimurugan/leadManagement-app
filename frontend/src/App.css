@@ -1,0 +1,259 @@
+/* ================= APP WRAPPER ================= */
+
+.app {
+    min-height: 100vh;
+    background: #f4f6f9;
+    color: #222;
+    transition: 0.3s ease;
+}
+
+.app.dark {
+    background: #121212;
+    color: #ffffff;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: #4f46e5;
+    color: white;
+    flex-wrap: wrap;
+}
+
+.app.dark .header {
+    background: #1e1e1e;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.theme-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+/* ================= MAIN CONTAINER ================= */
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 40px;
+}
+
+/* ================= FORM ================= */
+
+.form-container {
+    display: flex;
+    justify-content: center;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.app.dark .form-card {
+    background: #1e1e1e;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form input,
+form select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.app.dark form input,
+.app.dark form select {
+    background: #2a2a2a;
+    color: white;
+    border: 1px solid #444;
+}
+
+form button {
+    padding: 10px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    opacity: 0.9;
+}
+
+/* ================= LEAD LIST ================= */
+
+.LeadList-container {
+    width: 100%;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.app.dark .filters input,
+.app.dark .filters select {
+    background: #2a2a2a;
+    color: white;
+    border: 1px solid #444;
+}
+
+/* ================= TABLE ================= */
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+.lead-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border: 1px solid #ddd;
+    /* outer border */
+}
+
+.app.dark .lead-table {
+    background: #1e1e1e;
+    border: 1px solid #444;
+}
+
+/* table header */
+.lead-table thead {
+    background: #f1f3f5;
+}
+
+.app.dark .lead-table thead {
+    background: #2a2a2a;
+}
+
+/* all cells border */
+.lead-table th,
+.lead-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    /* full border all sides */
+    text-align: left;
+}
+
+.app.dark .lead-table th,
+.app.dark .lead-table td {
+    border: 1px solid #444;
+}
+
+/* hover row */
+.lead-table tbody tr:hover {
+    background: #f9f9f9;
+}
+
+.app.dark .lead-table tbody tr:hover {
+    background: #2a2a2a;
+}
+
+/* action button */
+.lead-table button {
+    padding: 6px 12px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ================= LEAD DETAIL ================= */
+
+.lead-detail-container {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.app.dark .lead-detail-container {
+    background: #1e1e1e;
+    border: 1px solid #444;
+}
+
+.lead-detail-container div {
+    margin-bottom: 10px;
+}
+
+.lead-detail-container button {
+    padding: 8px 16px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .container {
+        padding: 30px;
+    }
+}
+
+/* Small Tablet */
+@media (max-width: 768px) {
+    .filters {
+        flex-direction: column;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .theme-btn {
+        width: 100%;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .form-card {
+        max-width: 100%;
+    }
+}
